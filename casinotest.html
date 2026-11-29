@@ -511,4 +511,16 @@ const cfg={childList:true,characterData:true,subtree:true};
 new MutationObserver(()=>$$('.box .num').forEach(e=>fit(e,24))).observe($('#modal'),cfg);
 addEventListener('resize',()=>['#bal','#win','#ban span'].forEach(s=>fit($(s))));
 })();
-</script><style>/* transparent cut-out symbols: no blend needed */.cell img,.pt img{mix-blend-mode:normal;background:none}.cell img{object-fit:contain}</style></body></html>
+</script><style>/* transparent cut-out symbols: no blend needed */.cell img,.pt img{mix-blend-mode:normal;background:none}.cell img{object-fit:contain}</style><style>.rb#buy,.rb#buy.na{background:linear-gradient(#ffe39a,#ffb703);filter:none;color:#14141a;border-color:#14141a;box-shadow:0 3px 0 #7a5200,0 0 16px #ffb70066}.rb#buy:hover{filter:brightness(1.08)}.rb#buy:active{transform:scale(.96)}</style><style>/* mobile/portrait: bottom bar is full-width and sits flush with the bottom edge */
+.P #logo{top:calc(20px + var(--st,0px))}.P #frame{top:var(--ft,200px)}
+.P #hud{left:0;right:0;width:auto;top:auto;bottom:0;height:auto;border-width:2px 0 0;border-radius:24px 24px 0 0;padding:14px 16px calc(14px + var(--sb,0px));row-gap:10px;box-shadow:0 -10px 30px #000a;background:linear-gradient(#1d1d25,#0e0e13)}</style>
+<script>
+(()=>{
+const pr=document.createElement('div');pr.style.cssText='position:fixed;left:0;top:0;visibility:hidden;pointer-events:none;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)';document.body.append(pr);
+function fit2(){if(innerWidth/innerHeight>1.05)return;const cs=getComputedStyle(pr),sb=parseFloat(cs.paddingBottom)||0,sp=parseFloat(cs.paddingTop)||0,s=Math.min(innerWidth/540,innerHeight/800),w=innerWidth/s,h=innerHeight/s;
+ st.className='P';st.style.cssText=`width:${w}px;height:${h}px;transform:translate(-50%,-50%) scale(${s});--sb:${sb/s}px;--st:${sp/s}px`;
+ const lb=20+sp/s+$('#logo').offsetHeight+10+24,hh=$('#hud').offsetHeight,fh=$('#frame').offsetHeight,free=h-hh-lb;
+ st.style.setProperty('--ft',(lb+Math.max(0,(free-fh)/2))+'px')}
+addEventListener('resize',fit2);addEventListener('orientationchange',()=>setTimeout(fit2,150));fit2();
+})();
+</script></body></html>
