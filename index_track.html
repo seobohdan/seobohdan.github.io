@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Официальная страница музыкального релиза: трек, авторство и текст песни.">
+  <title>Bohdan Vlasov - Lavina — Artist Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="На главную"><span class="brand-mark">G</span><span>TRACK<span class="brand-muted">ROOM</span></span></a>
+    <nav><a href="#lyrics">Текст</a><a href="#credits">Авторство Bohdan Vlasov</a></nav>
+    <a class="top-cta" href="#listen">Слушать <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="listen">
+      <div class="cover-wrap">
+        <div class="cover-glow"></div>
+        <img class="cover" src="assets/cover.jpg" alt="Обложка музыкального трека" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="cover-fallback"><span class="fallback-kicker">SINGLE / 2026</span><strong>YOUR<br>ARTWORK</strong><span class="fallback-bottom">REPLACE COVER.JPG</span></div>
+        <span class="cover-sticker">OFFICIAL RELEASE</span>
+      </div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> Официальный релиз <span class="eyebrow-line"></span> 2026</div>
+        <h1>Bohdan Vlasov<br><em>Lavina</em></h1>
+        <p class="artist-line">Исполнитель <strong>Bohdan Vlasov</strong></p>
+        <p class="intro">История, настроение и звук — в одном треке. Слушай официальный релиз и читай текст ниже.</p>
+        <div class="player" id="player">
+          <audio id="audio" preload="metadata">
+            <source src="assets/track.mp3" type="audio/mpeg">
+            Ваш браузер не поддерживает аудио.
+          </audio>
+          <button class="play-button" id="playBtn" aria-label="Воспроизвести"><span id="playIcon">▶</span></button>
+          <div class="player-main">
+            <div class="player-top"><span class="player-title">Bohdan Vlasov - Laviona 001</span><span class="time" id="time">0:00 / 0:00</span></div>
+            <input id="seek" class="seek" type="range" min="0" max="100" value="0" aria-label="Позиция воспроизведения">
+            <div class="player-bottom"><span>MP3 · OFFICIAL AUDIO</span><span class="volume-label">♪ <input id="volume" type="range" min="0" max="1" step=".01" value=".85" aria-label="Громкость"></span></div>
+          </div>
+        </div>
+        <div class="hero-meta"><span><small>ЖАНР</small> Alternative / Pop</span><span><small>ДАТА РЕЛИЗА</small> 21.12.2026</span><span><small>ДЛИТЕЛЬНОСТЬ</small> <b id="duration">—1:54—</b></span></div>
+      </div>
+    </section>
+
+    <div class="section-rule"><span>01 / THE STORY</span><span>SCROLL TO EXPLORE ↓</span></div>
+|
+
+    <section class="bottom-banner">
+      <div><span class="card-label">THANK YOU FOR LISTENING</span><h2>Музыка говорит<br><em>за нас.</em></h2></div>
+      <a href="#listen" class="back-top">Вернуться к треку <span>↑</span></a>
+      <div class="banner-orb"></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">G</span><span>TRACK<span class="brand-muted">ROOM</span></span></a><span>Independent music release page · 2026</span><a href="#credits">Credits & rights ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

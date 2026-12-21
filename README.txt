@@ -1,20 +1,24 @@
-BULLS YOUTH — LANDING PAGE
-==========================
+TRACKROOM — шаблон страницы музыкального релиза
 
-Files:
-- index.html — 7-section one-page landing
-- style.css — responsive layout, design system and animations
-- script.js — mobile menu, scroll reveal and subtle hero interaction
+БЫСТРЫЙ СТАРТ
+1. Распакуйте архив.
+2. Положите обложку в assets/cover.jpg (желательно квадрат 1600×1600 px).
+3. Положите аудиофайл в assets/track.mp3.
+4. Откройте index.html в браузере или загрузите папку на хостинг.
 
-HOW TO RUN
-1. Extract the ZIP.
-2. Open index.html in a browser. For best results, use a local server such as VS Code Live Server.
-3. Internet connection is needed for Google Fonts and the remote photo URLs.
+ЧТО ИЗМЕНИТЬ В index.html
+- TRACK TITLE — название трека.
+- Artist Name — исполнитель.
+- Дату, жанр, описание и длительность/метаданные.
+- Текст песни внутри блока #lyricsText.
+- Автор текста, композитор, продюсер, студия и лейбл в блоке #credits.
+- Строку copyright.
 
-BEFORE PUBLISHING
-- Replace team@example.com with the real contact email.
-- Replace sample fixtures with confirmed games and locations.
-- Replace fictional roster names/photos with approved team information.
-- Shop buttons currently link to https://www.nba.com/bulls/; connect the correct store/product pages.
-- This is an independent concept and is not affiliated with or endorsed by the NBA or Chicago Bulls.
-- Product visuals are CSS mockups; use actual product photography for a commercial launch.
+ФАЙЛЫ
+index.html — разметка страницы
+style.css — адаптивный тёмный дизайн и анимации
+script.js — MP3-плеер, перемотка, громкость, копирование текста и reveal-анимации
+assets/cover.jpg — сюда добавить свою обложку
+assets/track.mp3 — сюда добавить свой MP3
+
+Это независимый дизайн, вдохновлённый тёмной редакционной подачей музыкальных платформ, без использования логотипа Genius.
