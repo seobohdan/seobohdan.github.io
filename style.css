@@ -1,3 +1,296 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#101010;color:#f5f3ef;font-family:"DM Sans",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}.ambient{position:absolute;pointer-events:none;filter:blur(100px);opacity:.18;border-radius:50%;z-index:-1}.ambient-one{width:420px;height:420px;background:#c5ff3f;top:80px;left:50%;}.ambient-two{width:340px;height:340px;background:#7a50ff;top:680px;right:-150px;opacity:.1}.topbar{height:82px;max-width:1240px;padding:0 34px;margin:auto;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;align-items:center;gap:10px;font:700 15px "Space Grotesk";letter-spacing:.08em}.brand-mark{width:29px;height:29px;border-radius:8px;background:#c5ff3f;color:#111;display:grid;place-items:center;font-size:19px}.brand-muted{color:#777}.topbar nav{display:flex;gap:34px;color:#aaa;font-size:13px}.topbar nav a:hover,footer a:hover{color:#c5ff3f}.top-cta{border:1px solid #ffffff35;border-radius:30px;padding:10px 17px;font-size:12px}.top-cta span{color:#c5ff3f;margin-left:12px}main{max-width:1240px;margin:auto;padding:0 34px}.hero{min-height:650px;padding:82px 0 70px;display:grid;grid-template-columns:minmax(300px,470px) 1fr;gap:clamp(50px,8vw,120px);align-items:center}.cover-wrap{position:relative;max-width:460px;width:100%;aspect-ratio:1;animation:rise .8s ease both}.cover-glow{position:absolute;inset:10%;background:#c5ff3f;filter:blur(65px);opacity:.16}.cover{position:relative;width:100%;height:100%;object-fit:cover;border-radius:5px;box-shadow:0 35px 90px #0009}.cover-fallback{position:absolute;inset:0;display:none;place-items:center;align-content:center;gap:30px;background:radial-gradient(circle at 70% 25%,#566a2d,#252b1c 35%,#111 75%);border:1px solid #ffffff20;overflow:hidden}.cover-fallback:before{content:"";position:absolute;width:75%;aspect-ratio:1;border:1px solid #c5ff3f66;border-radius:50%;box-shadow:0 0 70px #c5ff3f22,inset 0 0 70px #c5ff3f18}.cover-fallback strong{font:700 clamp(45px,7vw,76px)/.82 "Space Grotesk";letter-spacing:-.08em;text-align:center;color:#f5f3ef;z-index:1}.fallback-kicker,.fallback-bottom{z-index:1;font-size:9px;letter-spacing:.2em;color:#c5ff3f}.cover-sticker{position:absolute;bottom:22px;left:-16px;background:#c5ff3f;color:#111;padding:10px 14px;font-size:9px;font-weight:800;letter-spacing:.14em;transform:rotate(-4deg)}.hero-copy{animation:rise .8s .12s ease both}.eyebrow,.card-label{font-size:10px;letter-spacing:.17em;color:#9c9c96;font-weight:700}.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#c5ff3f;box-shadow:0 0 12px #c5ff3f;margin-right:9px}.eyebrow-line{display:inline-block;width:34px;height:1px;background:#555;vertical-align:middle;margin:0 12px}h1{font:700 clamp(64px,9vw,112px)/.83 "Space Grotesk";letter-spacing:-.095em;margin:32px 0 22px}h1 em,.bottom-banner em{font-style:normal;color:#c5ff3f}.artist-line{color:#888;font-size:14px}.artist-line strong{color:#f4f2ed;margin-left:8px}.intro{max-width:430px;color:#92928c;font-size:13px;line-height:1.8;margin:22px 0 27px}.player{display:flex;align-items:center;gap:17px;max-width:520px;padding:17px 18px;border:1px solid #ffffff20;background:#191919;border-radius:7px;box-shadow:0 15px 35px #0003}.play-button{width:43px;height:43px;border:0;border-radius:50%;background:#c5ff3f;color:#111;cursor:pointer;font-size:15px;transition:transform .2s,box-shadow .2s}.play-button:hover{transform:scale(1.08);box-shadow:0 0 22px #c5ff3f44}.player-main{flex:1;min-width:0}.player-top,.player-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px}.player-title{font-size:11px;font-weight:800;letter-spacing:.05em}.time,.player-bottom{font-size:9px;color:#777;font-variant-numeric:tabular-nums}.seek{width:100%;height:3px;margin:12px 0 8px;accent-color:#c5ff3f;cursor:pointer}.volume-label{display:flex;align-items:center;gap:5px}.volume-label input{width:55px;height:3px;accent-color:#c5ff3f}.hero-meta{display:flex;gap:30px;margin-top:28px}.hero-meta span{font-size:10px;color:#ddd}.hero-meta small{display:block;color:#686862;font-size:8px;letter-spacing:.12em;margin-bottom:7px}.section-rule{border-top:1px solid #ffffff1c;border-bottom:1px solid #ffffff1c;padding:15px 0;display:flex;justify-content:space-between;color:#777;font-size:9px;letter-spacing:.15em}.content-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,.7fr);gap:clamp(45px,8vw,110px);padding:82px 0 100px}.section-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff20;padding-bottom:22px}.section-heading>div{display:flex;align-items:center;gap:14px}.section-index{color:#c5ff3f;font:600 12px "Space Grotesk"}.section-heading h2{font:600 27px "Space Grotesk";letter-spacing:-.05em;margin:0}.copy-btn{background:none;border:1px solid #ffffff2a;color:#aaa;padding:10px 13px;border-radius:3px;font:500 10px "DM Sans";cursor:pointer}.copy-btn span{color:#c5ff3f;margin-left:8px}.copy-btn:hover{border-color:#c5ff3f;color:#fff}.lyrics{padding:27px 0 20px;font-size:16px;line-height:2;color:#d4d2cd}.lyrics p{margin:0 0 27px}.lyrics .verse-label{font-size:10px;letter-spacing:.14em;color:#c5ff3f;font-weight:700;margin:28px 0 9px}.lyrics-note{border-top:1px solid #ffffff18;padding-top:18px;color:#777;font-size:10px}.lyrics-note span{color:#c5ff3f;margin-right:8px}.side-column{display:flex;flex-direction:column;gap:18px}.about-card,.credits-card{background:#191919;border:1px solid #ffffff12;padding:27px;border-radius:5px}.about-card{background:linear-gradient(145deg,#22291a,#191919 70%)}.about-card h3{font:600 25px/1.1 "Space Grotesk";letter-spacing:-.05em;margin:20px 0 13px}.about-card p{font-size:12px;line-height:1.8;color:#999;margin:0}.mini-tags{display:flex;gap:8px;margin-top:22px}.mini-tags span{font-size:8px;letter-spacing:.12em;border:1px solid #ffffff20;padding:7px 9px;color:#c5ff3f}.credits-card h3{font:600 23px "Space Grotesk";margin:16px 0 22px}.credits-card dl{margin:0}.credits-card dl div{display:flex;justify-content:space-between;gap:15px;padding:12px 0;border-bottom:1px solid #ffffff12}.credits-card dt{font-size:10px;color:#777}.credits-card dd{margin:0;text-align:right;font-size:10px;color:#e8e6df;font-weight:600}.copyright{font-size:9px;color:#777;margin-top:20px}.bottom-banner{position:relative;overflow:hidden;background:#c5ff3f;color:#111;min-height:230px;padding:43px 48px;display:flex;justify-content:space-between;align-items:center;margin-bottom:60px}.bottom-banner .card-label{color:#4c5d26}.bottom-banner h2{font:700 clamp(35px,5vw,58px)/.95 "Space Grotesk";letter-spacing:-.07em;margin:16px 0 0}.bottom-banner em{color:#526b1e}.back-top{z-index:1;border:1px solid #1116;padding:13px 16px;border-radius:3px;font-size:11px;font-weight:700}.back-top span{margin-left:18px}.banner-orb{position:absolute;width:280px;height:280px;border:1px solid #1112;border-radius:50%;right:22%;top:-120px;box-shadow:0 0 0 30px #11108,0 0 0 60px #11105}footer{max-width:1240px;margin:auto;padding:0 34px 30px;display:flex;justify-content:space-between;align-items:center;color:#666;font-size:9px}.footer-brand{color:#eee;font-size:11px}.footer-brand .brand-mark{width:23px;height:23px;font-size:15px}@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}@media(max-width:800px){.topbar{height:70px;padding:0 20px}.topbar nav{gap:17px}.top-cta{padding:9px 12px}main{padding:0 20px}.hero{grid-template-columns:1fr;gap:45px;padding:55px 0 50px}.cover-wrap{max-width:440px;margin:auto}.hero-copy{max-width:600px;margin:auto;width:100%}.hero-meta{gap:18px;flex-wrap:wrap}.content-grid{grid-template-columns:1fr;gap:38px;padding:55px 0 70px}.side-column{display:grid;grid-template-columns:1fr 1fr}.bottom-banner{padding:35px 28px}.banner-orb{right:10%}footer{padding:0 20px 25px;gap:15px;flex-wrap:wrap}}@media(max-width:520px){.topbar nav{display:none}h1{font-size:68px}.cover-wrap{width:calc(100% - 18px)}.hero{padding-top:42px}.player{padding:13px;gap:12px}.hero-meta{justify-content:space-between;gap:12px}.section-rule{font-size:8px}.section-heading h2{font-size:23px}.copy-btn{font-size:9px;padding:9px}.lyrics{font-size:14px}.side-column{display:flex}.bottom-banner{min-height:250px;align-items:flex-start;flex-direction:column;gap:28px}.banner-orb{right:-70px;top:-60px}.back-top{margin-top:0}footer{font-size:8px}}
+*,
+*::before,
+*::after { box-sizing: border-box; }
 
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.is-visible{opacity:1;transform:translateY(0)}
+:root {
+  color-scheme: dark;
+  --bg: #101010;
+  --panel: #191919;
+  --text: #f5f3ef;
+  --muted: #92928c;
+  --line: rgba(255,255,255,.12);
+  --accent: #c5ff3f;
+  --page-width: 1240px;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "DM Sans", Arial, sans-serif;
+  overflow-x: clip;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }
+.ambient { position: absolute; pointer-events: none; filter: blur(100px); opacity: .16; border-radius: 50%; z-index: 0; }
+.ambient-one { width: min(420px, 75vw); aspect-ratio: 1; background: var(--accent); top: 80px; left: 45%; }
+.ambient-two { width: 340px; aspect-ratio: 1; background: #7a50ff; top: 680px; right: -150px; opacity: .08; }
+
+.topbar, main, footer { position: relative; z-index: 1; }
+.topbar {
+  width: min(100%, var(--page-width));
+  min-height: 76px;
+  padding: 0 34px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid rgba(255,255,255,.07);
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; font: 700 14px "Space Grotesk", sans-serif; letter-spacing: .08em; white-space: nowrap; }
+.brand-mark { width: 29px; height: 29px; flex: 0 0 29px; border-radius: 8px; background: var(--accent); color: #111; display: grid; place-items: center; font-size: 21px; }
+.brand-muted { color: #777; }
+.topbar nav { display: flex; align-items: center; gap: 30px; color: #aaa; font-size: 13.2px; }
+.topbar nav a, footer a { transition: color .2s ease; }
+.topbar nav a:hover, footer a:hover { color: var(--accent); }
+.top-cta { border: 1px solid #ffffff35; border-radius: 30px; padding: 10px 16px; font-size: 12.1px; white-space: nowrap; }
+.top-cta span { color: var(--accent); margin-left: 10px; }
+
+main { width: min(100%, var(--page-width)); margin: auto; padding: 0 34px; }
+.hero {
+  min-height: 610px;
+  padding: 76px 0 72px;
+  display: grid;
+  grid-template-columns: minmax(260px, 440px) minmax(0, 1fr);
+  gap: clamp(42px, 7vw, 100px);
+  align-items: center;
+}
+.cover-wrap { position: relative; width: 100%; max-width: 440px; aspect-ratio: 1; isolation: isolate; animation: rise .7s ease both; }
+.cover-glow { position: absolute; z-index: -1; inset: 10%; background: var(--accent); filter: blur(65px); opacity: .16; }
+.cover { position: relative; width: 100%; height: 100%; object-fit: cover; border-radius: 5px; box-shadow: 0 30px 75px #0009; }
+.cover-fallback { position: absolute; inset: 0; display: none; place-items: center; align-content: center; gap: 25px; overflow: hidden; background: radial-gradient(circle at 70% 25%,#566a2d,#252b1c 35%,#111 75%); border: 1px solid #ffffff20; }
+.cover-fallback::before { content: ""; position: absolute; width: 75%; aspect-ratio: 1; border: 1px solid #c5ff3f66; border-radius: 50%; box-shadow: 0 0 70px #c5ff3f22,inset 0 0 70px #c5ff3f18; }
+.cover-fallback strong { z-index: 1; font: 700 clamp(42px,6vw,72px)/.9 "Space Grotesk",sans-serif; letter-spacing: -.08em; }
+.fallback-kicker, .fallback-bottom { z-index: 1; color: var(--accent); font-size: 9px; letter-spacing: .2em; }
+.cover-sticker { position: absolute; bottom: 20px; left: -12px; background: var(--accent); color: #111; padding: 9px 12px; font-size: 8px; font-weight: 800; letter-spacing: .14em; transform: rotate(-4deg); }
+.hero-copy { min-width: 0; animation: rise .7s .1s ease both; }
+.eyebrow, .card-label { font-size: 10px; letter-spacing: .16em; color: #9c9c96; font-weight: 700; }
+.live-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); margin-right: 8px; }
+.eyebrow-line { display: inline-block; width: 28px; height: 1px; background: #555; vertical-align: middle; margin: 0 9px; }
+h1 { margin: 26px 0 17px; font: 700 clamp(48px, 6.5vw, 88px)/.9 "Space Grotesk",sans-serif; letter-spacing: -.09em; overflow-wrap: anywhere; }
+h1 em, .content-grid h2 em, .bottom-banner em { color: var(--accent); font-style: normal; }
+.artist-line { color: #888; font-size: 13px; margin: 0; }
+.artist-line strong { color: #f4f2ed; margin-left: 7px; }
+.intro { max-width: 420px; color: var(--muted); font-size: 12px; line-height: 1.7; margin: 21px 0 25px; }
+
+
+[class="[&_path]:transition-[d] [&_path]:duration-[3s] block h-full w-full object-contain drop-shadow-logo md:drop-shadow-none"] {
+  display: none!important;
+}
+svg[class*="drop-shadow-logo"][class*="object-contain"] {
+  display: none!important;
+}
+
+
+.track-list { display: grid; gap: 14px; width: 100%; max-width: 560px; }
+.player {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  padding: 16px 18px;
+  border: 1px solid #ffffff20;
+  background: rgba(25,25,25,.94);
+  border-radius: 8px;
+  box-shadow: 0 12px 28px #0002;
+  transition: border-color .2s ease, background .2s ease;
+}
+.player.is-playing { border-color: #c5ff3f80; background: #1c2117; }
+.play-button {
+  width: 54px; height: 54px; flex: 0 0 54px;
+  display: grid; place-items: center;
+  border: 0; border-radius: 50%;
+  color: #111; background: var(--accent);
+  cursor: pointer; transition: transform .18s ease, box-shadow .18s ease;
+}
+.play-button:hover { transform: scale(1.06); box-shadow: 0 0 20px #c5ff3f44; }
+.play-button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.icon { width: 22px; height: 22px; }
+.play-button .icon-pause { display: none; }
+.player.is-playing .icon-play { display: none; }
+.player.is-playing .icon-pause { display: block; }
+.player-main { flex: 1; min-width: 0; }
+.player-top, .player-bottom { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-width: 0; }
+.player-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11px; font-weight: 800; letter-spacing: .025em; }
+.track-number { color: var(--accent); margin-left: 5px; font-size: 9px; }
+.time { flex: 0 0 auto; color: #888; font-size: 10px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.time-separator { color: #555; }
+.seek { display: block; width: 100%; height: 6px; margin: 13px 0 10px; accent-color: var(--accent); cursor: pointer; touch-action: pan-y; }
+.player-bottom { color: #777; font-size: 9px; letter-spacing: .07em; }
+.meta-dot { color: var(--accent); }
+.volume-label { display: flex; align-items: center; gap: 5px; }
+.volume-icon { width: 14px; height: 14px; color: #999; }
+.volume { width: 68px; height: 4px; accent-color: var(--accent); cursor: pointer; }
+.audio-hint { min-height: 14px; margin: 0; color: #73736d; font-size: 9px; }
+.audio-hint.is-error { color: #ff9b8f; }
+.suno-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 15px; color: #c5ff3f; font-size: 10px; }
+.external-icon { width: 14px; height: 14px; }
+.suno-link:hover { color: #e0ff9a; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 30px; }
+.hero-meta span { color: #ddd; font-size: 9px; }
+.hero-meta small { display: block; color: #686862; font-size: 8px; letter-spacing: .12em; margin-bottom: 6px; }
+
+.section-rule { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 17px 0; display: flex; justify-content: space-between; gap: 12px; color: #777; font-size: 8px; letter-spacing: .14em; }
+.content-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(280px,.75fr); gap: clamp(40px,8vw,100px); padding: 88px 0 104px; align-items: start; }
+.content-grid h2 { margin: 18px 0 14px; font: 600 clamp(30px,4vw,46px)/1 "Space Grotesk",sans-serif; letter-spacing: -.06em; }
+.credits-intro p { max-width: 360px; color: #92928c; font-size: 12px; line-height: 1.8; }
+.credits-card { background: #191919; border: 1px solid #ffffff12; padding: 30px; border-radius: 6px; }
+.credits-card h3 { margin: 15px 0 18px; font: 600 23px "Space Grotesk",sans-serif; }
+.credits-card dl { margin: 0; }
+.credits-card dl div { display: flex; justify-content: space-between; gap: 14px; padding: 12px 0; border-bottom: 1px solid #ffffff12; }
+.credits-card dt { color: #777; font-size: 10px; }
+.credits-card dd { margin: 0; color: #e8e6df; text-align: right; font-size: 10px; font-weight: 600; }
+.copyright { margin: 17px 0 0; color: #777; font-size: 9px; line-height: 1.6; }
+
+.bottom-banner { position: relative; isolation: isolate; overflow: hidden; min-height: 210px; margin-bottom: 55px; padding: 48px 52px; display: flex; justify-content: space-between; align-items: center; gap: 20px; background: var(--accent); color: #111; }
+.bottom-banner .card-label { color: #4c5d26; }
+.bottom-banner h2 { margin: 14px 0 0; font: 700 clamp(34px,5vw,56px)/.95 "Space Grotesk",sans-serif; letter-spacing: -.07em; }
+.bottom-banner em { color: #526b1e; }
+.back-top { z-index: 1; border: 1px solid #1116; padding: 15px 18px; border-radius: 3px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+.back-top span { margin-left: 12px; }
+.banner-orb { position: absolute; z-index: -1; width: 260px; aspect-ratio: 1; border: 1px solid #1112; border-radius: 50%; right: 22%; top: -120px; box-shadow: 0 0 0 30px #11108,0 0 0 60px #11105; }
+footer { width: min(100%,var(--page-width)); margin: auto; padding: 0 34px 26px; display: flex; justify-content: space-between; align-items: center; gap: 16px; color: #666; font-size: 9px; }
+.footer-brand { color: #eee; font-size: 10px; }
+.footer-brand .brand-mark { width: 23px; height: 23px; flex-basis: 23px; font-size: 15px; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (max-width: 820px) {
+  .topbar { min-height: 66px; padding: 0 22px; }
+  main { padding: 0 22px; }
+  .hero { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 30px; padding: 48px 0; }
+  h1 { font-size: clamp(43px,6vw,62px); }
+  .cover-sticker { left: -7px; }
+  .content-grid { gap: 35px; padding: 58px 0 68px; }
+  footer { padding: 0 22px 22px; }
+}
+
+@media (max-width: 640px) {
+  html { scroll-padding-top: 12px; }
+  .topbar { min-height: 58px; padding: 0 16px; gap: 10px; }
+  .brand { gap: 8px; font-size: 13.2px; }
+  .brand-mark { width: 25px; height: 25px; flex-basis: 25px; font-size: 16px; border-radius: 7px; }
+  .topbar nav { display: none; }
+  .top-cta { padding: 8px 12px; font-size: 10px; }
+  main { padding: 0 16px; }
+  .hero {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    padding: 24px 0 28px;
+  }
+  .hero-copy { order: 1; width: 100%; }
+  .cover-wrap { order: 2; width: min(58%, 210px); max-width: 210px; margin: 3px auto 0; }
+  .cover-sticker { bottom: 10px; left: -9px; padding: 7px 9px; font-size: 7px; }
+  .eyebrow { font-size: 8px; letter-spacing: .12em; }
+  .eyebrow-line { width: 18px; margin: 0 6px; }
+  h1 { margin: 14px 0 8px; font-size: clamp(38px, 10.5vw, 54px); line-height: .91; letter-spacing: -.085em; }
+  .artist-line { font-size: 11px; }
+  .intro { display: none; }
+  .track-list { gap: 8px; margin-top: 15px; }
+  .player { gap: 11px; padding: 10px 11px; border-radius: 7px; }
+  .play-button { width: 39px; height: 39px; flex-basis: 39px; }
+  .play-button .icon { width: 17px; height: 17px; }
+  .player-title { font-size: 10px; }
+  .time { font-size: 8px; }
+  .seek { margin: 7px 0 6px; }
+  .player-bottom { font-size: 7px; }
+  .volume { width: 43px; }
+  .audio-hint { font-size: 8px; }
+  .suno-link { margin-top: 11px; font-size: 9px; }
+  .hero-meta { gap: 14px 20px; margin-top: 15px; }
+  .hero-meta span { font-size: 8px; }
+  .hero-meta small { font-size: 7px; margin-bottom: 4px; }
+  .section-rule { padding: 11px 0; font-size: 7px; }
+  .content-grid { grid-template-columns: 1fr; gap: 22px; padding: 38px 0 46px; }
+  .content-grid h2 { font-size: 34px; }
+  .credits-card { padding: 20px; }
+  .bottom-banner { min-height: 0; margin-bottom: 35px; padding: 28px 22px; flex-direction: column; align-items: flex-start; gap: 23px; }
+  .bottom-banner h2 { font-size: 38px; }
+  .back-top { font-size: 9px; }
+  .banner-orb { right: -95px; top: -75px; }
+  footer { padding: 0 16px 20px; flex-wrap: wrap; font-size: 8px; }
+  footer > span { order: 3; width: 100%; }
+}
+
+@media (max-width: 360px) {
+  .topbar, main, footer { padding-left: 12px; padding-right: 12px; }
+  h1 { font-size: 36px; }
+  .player { padding: 9px; gap: 8px; }
+  .play-button { width: 36px; height: 36px; flex-basis: 36px; }
+  .volume { width: 35px; }
+  .hero-meta { gap: 12px; }
+  .bottom-banner { padding: 25px 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+
+/* Comfort sizing pass: larger controls, clearer type and more consistent spacing */
+.player { gap: 17px; padding: 17px 18px; }
+.play-button { width: 56px; height: 56px; flex-basis: 56px; }
+.play-button .icon { width: 23px; height: 23px; }
+.player-title { font-size: 12px; }
+.time { font-size: 10px; }
+.player-bottom { font-size: 9px; }
+.seek { height: 6px; margin: 13px 0 10px; }
+.volume { width: 68px; height: 4px; }
+.track-list { gap: 13px; }
+.audio-hint { font-size: 10px; min-height: 16px; }
+.suno-link { font-size: 11px; margin-top: 17px; }
+.intro { font-size: 13px; line-height: 1.8; }
+.hero-meta { gap: 26px; margin-top: 29px; }
+.hero-meta span { font-size: 10px; }
+.hero-meta small { font-size: 9px; }
+.credits-card { padding: 30px; }
+.credits-card dt, .credits-card dd { font-size: 11px; }
+.copyright { font-size: 10px; }
+.topbar nav { font-size: 13px; }
+.top-cta { font-size: 12px; padding: 12px 18px; }
+
+@media (max-width: 640px) {
+  .hero { gap: 26px; padding: 30px 0 34px; }
+  .hero-copy { gap: 0; }
+  .eyebrow { font-size: 9px; }
+  h1 { margin: 17px 0 11px; font-size: clamp(42px, 11vw, 58px); }
+  .artist-line { font-size: 12px; }
+  .track-list { gap: 11px; margin-top: 19px; }
+  .player { gap: 13px; padding: 14px 13px; }
+  .play-button { width: 49px; height: 49px; flex-basis: 49px; }
+  .play-button .icon { width: 21px; height: 21px; }
+  .player-title { font-size: 11px; }
+  .time { font-size: 9px; }
+  .seek { height: 6px; margin: 11px 0 9px; }
+  .player-bottom { font-size: 8px; }
+  .volume { width: 52px; height: 4px; }
+  .audio-hint { font-size: 9px; }
+  .suno-link { font-size: 10px; margin-top: 14px; }
+  .hero-meta { gap: 18px 23px; margin-top: 21px; }
+  .hero-meta span { font-size: 9px; }
+  .hero-meta small { font-size: 8px; margin-bottom: 6px; }
+  .cover-wrap { width: min(54%, 205px); }
+  .section-rule { padding: 14px 0; font-size: 8px; }
+  .content-grid { gap: 28px; padding: 46px 0 56px; }
+  .credits-card { padding: 24px; }
+  .credits-card dt, .credits-card dd { font-size: 10px; }
+  .bottom-banner { padding: 32px 24px; gap: 26px; }
+  .back-top { padding: 14px 17px; font-size: 10px; }
+}
+
+@media (max-width: 360px) {
+  .player { gap: 10px; padding: 12px 10px; }
+  .play-button { width: 45px; height: 45px; flex-basis: 45px; }
+  .player-title { font-size: 10px; }
+  .time { font-size: 8px; }
+  .volume { width: 43px; }
+  .hero-meta { gap: 15px; }
+}
