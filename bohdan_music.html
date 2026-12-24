@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Bohdan Vlasov — Lavina. Официальный музыкальный релиз, аудио и информация об авторстве.">
+  <title>Bohdan Vlasov — Lavina | GTRACKROOM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="GTRACKROOM — на главную">
+      <span class="brand-mark" aria-hidden="true">G</span>
+      <span>GTRACK<span class="brand-muted">ROOM</span></span>
+    </a>
+    <nav aria-label="Основная навигация">
+      <a href="#listen">Слушать</a>
+      <a href="#credits">Авторство</a>
+    </nav>
+    <a class="top-cta" href="#listen">К трекам <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="listen" aria-labelledby="release-title">
+      <div class="cover-wrap">
+        <div class="cover-glow" aria-hidden="true"></div>
+        <img class="cover" src="assets/cover.jpg" alt="Обложка релиза Bohdan Vlasov — Lavina">
+        <div class="cover-fallback" aria-hidden="true">
+          <span class="fallback-kicker">SINGLE / 2026</span>
+          <strong>LAVINA</strong>
+          <span class="fallback-bottom">BOHDAN VLASOV</span>
+        </div>
+        <span class="cover-sticker">OFFICIAL RELEASE</span>
+      </div>
+
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> ОФИЦИАЛЬНЫЙ РЕЛИЗ <span class="eyebrow-line"></span> 2026</div>
+        <h1 id="release-title">Bohdan Vlasov<br><em>Lavina</em></h1>
+        <p class="artist-line">Исполнитель <strong>Bohdan Vlasov</strong></p>
+        <p class="intro">История, настроение и звук — в одном релизе. Выбери трек и слушай.</p>
+
+        <div class="track-list" aria-label="Аудиотреки">
+          <article class="player" data-src="assets/track.mp3">
+            <audio preload="metadata"></audio>
+            <button type="button" class="play-button" aria-label="Воспроизвести Laviona 001" aria-pressed="false">
+              <svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l10 6.2a1.1 1.1 0 0 1 0 1.8l-10 6.2c-.7.4-1.6-.1-1.6-.9V5.8Z" fill="currentColor"/></svg>
+              <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+            </button>
+            <div class="player-main">
+              <div class="player-top">
+                <span class="player-title">Laviona <span class="track-number">001</span></span>
+                <span class="time"><span class="current-time">0:00</span><span class="time-separator"> / </span><span class="duration">--:--</span></span>
+              </div>
+              <input class="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Позиция трека Laviona">
+              <div class="player-bottom">
+                <span>MP3 <span class="meta-dot">·</span> OFFICIAL AUDIO</span>
+                <label class="volume-label" aria-label="Громкость">
+                  <svg class="icon volume-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Zm12.2-.8a5 5 0 0 1 0 7.6m2.5-10a8.5 8.5 0 0 1 0 12.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <input class="volume" type="range" min="0" max="1" step=".01" value=".85" aria-label="Громкость Laviona">
+                </label>
+              </div>
+            </div>
+          </article>
+
+          <article class="player" data-src="assets/track2.mp3">
+            <audio preload="metadata"></audio>
+            <button type="button" class="play-button" aria-label="Воспроизвести December 002" aria-pressed="false">
+              <svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l10 6.2a1.1 1.1 0 0 1 0 1.8l-10 6.2c-.7.4-1.6-.1-1.6-.9V5.8Z" fill="currentColor"/></svg>
+              <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+            </button>
+            <div class="player-main">
+              <div class="player-top">
+                <span class="player-title">December <span class="track-number">002</span></span>
+                <span class="time"><span class="current-time">0:00</span><span class="time-separator"> / </span><span class="duration">--:--</span></span>
+              </div>
+              <input class="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Позиция трека December">
+              <div class="player-bottom">
+                <span>MP3 <span class="meta-dot">·</span> OFFICIAL AUDIO</span>
+                <label class="volume-label" aria-label="Громкость">
+                  <svg class="icon volume-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Zm12.2-.8a5 5 0 0 1 0 7.6m2.5-10a8.5 8.5 0 0 1 0 12.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <input class="volume" type="range" min="0" max="1" step=".01" value=".85" aria-label="Громкость December">
+                </label>
+              </div>
+            </div>
+          </article>
+          <p class="audio-hint" role="status">Выбери трек, чтобы начать прослушивание.</p>
+        </div>
+
+    <iframe src="https://suno.com/embed/3c95236e-0840-4df9-97cb-e2a786b48281" width="100%" height="100%" frameborder="0" allow="autoplay;  fullscreen" allowfullscreen loading="lazy"><a href="https://suno.com/song/3c95236e-0840-4df9-97cb-e2a786b48281">Listen on Suno</a></iframe>
+
+
+        <div class="hero-meta">
+          <span><small>ЖАНР</small>Alternative / Pop</span>
+          <span><small>ДАТА РЕЛИЗА</small>24.12.2026</span>
+          <span><small>ФОРМАТ</small>MP3</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-rule"><span>01 / THE STORY</span><span>SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span></div>
+
+    <section class="content-grid" id="credits">
+      <div class="credits-intro">
+        <span class="card-label">02 / CREDITS & RIGHTS</span>
+        <h2>Музыка имеет<br><em>свою историю.</em></h2>
+        <p>Официальная страница релиза Bohdan Vlasov. Информация об авторстве и исполнителе.</p>
+      </div>
+      <aside class="credits-card">
+        <span class="card-label">RELEASE CREDITS</span>
+        <h3>Авторство</h3>
+        <dl>
+          <div><dt>Исполнитель</dt><dd>Bohdan Vlasov</dd></div>
+          <div><dt>Автор текста</dt><dd>Bohdan Vlasov</dd></div>
+          <div><dt>Релиз</dt><dd>Lavina</dd></div>
+          <div><dt>Дата</dt><dd>24.12.2026</dd></div>
+          <div><dt>Жанр</dt><dd>Alternative / Pop</dd></div>
+        </dl>
+        <p class="copyright">© 2026 Bohdan Vlasov. Все права на текст принадлежат автору.</p>
+      </aside>
+    </section>
+
+    <section class="bottom-banner">
+      <div><span class="card-label">THANK YOU FOR LISTENING</span><h2>Музыка говорит<br><em>за нас.</em></h2></div>
+      <a href="#listen" class="back-top">Вернуться к трекам <span aria-hidden="true">↑</span></a>
+      <div class="banner-orb" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">G</span><span>GTRACK<span class="brand-muted">ROOM</span></span></a>
+    <span>Independent music release page · 2026</span>
+    <a href="#credits">Credits & rights ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
