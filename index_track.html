@@ -32,19 +32,43 @@
         <h1>Bohdan Vlasov<br><em>Lavina</em></h1>
         <p class="artist-line">Исполнитель <strong>Bohdan Vlasov</strong></p>
         <p class="intro">История, настроение и звук — в одном треке. Слушай официальный релиз и читай текст ниже.</p>
-        <div class="player" id="player">
-          <audio id="audio" preload="metadata">
-            <source src="assets/track.mp3" type="audio/mpeg">
-            Ваш браузер не поддерживает аудио.
-          </audio>
-          <button class="play-button" id="playBtn" aria-label="Воспроизвести"><span id="playIcon">▶</span></button>
-          <div class="player-main">
-            <div class="player-top"><span class="player-title">Bohdan Vlasov - Laviona 001</span><span class="time" id="time">0:00 / 0:00</span></div>
-            <input id="seek" class="seek" type="range" min="0" max="100" value="0" aria-label="Позиция воспроизведения">
-            <div class="player-bottom"><span>MP3 · OFFICIAL AUDIO</span><span class="volume-label">♪ <input id="volume" type="range" min="0" max="1" step=".01" value=".85" aria-label="Громкость"></span></div>
-          </div>
-        </div>
-        <div class="hero-meta"><span><small>ЖАНР</small> Alternative / Pop</span><span><small>ДАТА РЕЛИЗА</small> 21.12.2026</span><span><small>ДЛИТЕЛЬНОСТЬ</small> <b id="duration">—1:54—</b></span></div>
+       <div class="player" data-src="assets/track.mp3" style="margin-bottom: 20px;">
+  <audio preload="metadata"></audio>
+  <button type="button" class="play-button" aria-label="Воспроизвести">
+    <span class="play-icon">▶</span>
+  </button>
+  <div class="player-main">
+    <div class="player-top">
+      <span class="player-title">Bohdan Vlasov - Laviona 001</span>
+      <span class="time">0:00 / 0:00</span>
+    </div>
+    <input class="seek" type="range" min="0" max="100" value="0" aria-label="Позиция воспроизведения">
+    <div class="player-bottom">
+      <span>MP3 · OFFICIAL AUDIO</span>
+      <span class="volume-label">♪ <input class="volume" type="range" min="0" max="1" step=".01" value=".85" aria-label="Громкость"></span>
+    </div>
+  </div>
+</div>
+
+<div class="player" data-src="assets/track2.mp3">
+  <audio preload="metadata"></audio>
+  <button type="button" class="play-button" aria-label="Воспроизвести">
+    <span class="play-icon">▶</span>
+  </button>
+  <div class="player-main">
+    <div class="player-top">
+      <span class="player-title">Bohdan Vlasov - december 002</span>
+      <span class="time">0:00 / 0:00</span>
+    </div>
+    <input class="seek" type="range" min="0" max="100" value="0" aria-label="Позиция воспроизведения">
+    <div class="player-bottom">
+      <span>MP3 · OFFICIAL AUDIO</span>
+      <span class="volume-label">♪ <input class="volume" type="range" min="0" max="1" step=".01" value=".85" aria-label="Громкость"></span>
+    </div>
+  </div>
+</div>
+
+        <div class="hero-meta"><span><small>ЖАНР</small> Alternative / Pop</span><span><small>ДАТА РЕЛИЗА</small> 24.12.2026</span><span><small>ДЛИТЕЛЬНОСТЬ</small> <b id="duration">—2:24—</b></span></div>
       </div>
     </section>
 
